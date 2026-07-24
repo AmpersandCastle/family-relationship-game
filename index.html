@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7c563b">
+<title>Family Question Deck</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+<header class="app-header">
+  <div><h1>🎴 Question Deck</h1><p id="profileSubtitle">A deck for good conversations.</p></div>
+  <button id="themeBtn" class="icon-btn" aria-label="Toggle theme">🌙</button>
+</header>
+
+<nav class="tabs">
+  <button class="tab active" data-view="play">Play</button>
+  <button class="tab" data-view="packs">Packs</button>
+  <button class="tab" data-view="favorites">Favourites</button>
+  <button class="tab" data-view="profiles">Profiles</button>
+</nav>
+
+<main>
+<section id="playView" class="view active">
+  <div class="stats">
+    <span id="remainingStat">0 remaining</span><span id="drawnStat">0 drawn</span><span id="favoriteStat">0 favourites</span>
+  </div>
+
+  <div class="toolbar">
+    <button id="tonightBtn">✨ Tonight's Deck</button>
+    <button id="resetBtn">Shuffle & Reset</button>
+  </div>
+
+  <section id="cardStage" class="card-stage">
+    <div id="emptyState" class="empty-state">
+      <div class="deck-icon">🎴</div>
+      <h2>Ready for a card?</h2>
+      <p>Your progress and favourites stay on this device.</p>
+      <button id="drawBtn" class="primary">Draw a card</button>
+    </div>
+
+    <article id="questionCard" class="question-card hidden">
+      <button id="favoriteBtn" class="card-action favorite" aria-label="Favourite">☆</button>
+      <div id="cardIcon" class="card-icon"></div>
+      <div id="cardCategory" class="card-category"></div>
+      <div id="cardQuestion" class="card-question"></div>
+      <div id="cardInstruction" class="card-instruction"></div>
+      <div class="card-footer">
+        <button id="skipBtn">Put away</button>
+        <button id="nextBtn" class="primary">Next card</button>
+      </div>
+    </article>
+  </section>
+  <p id="status" class="status"></p>
+</section>
+
+<section id="packsView" class="view">
+  <div class="section-heading"><div><h2>Choose packs</h2><p>Selections are saved separately for each profile.</p></div><button id="selectAllBtn">Select all</button></div>
+  <div id="packList" class="pack-list"></div>
+</section>
+
+<section id="favoritesView" class="view">
+  <div class="section-heading"><div><h2>Favourites</h2><p>Tap a card to open it.</p></div><button id="clearFavoritesBtn">Clear</button></div>
+  <div id="favoritesList" class="saved-list"></div>
+</section>
+
+<section id="profilesView" class="view">
+  <div class="section-heading"><div><h2>Profiles</h2><p>Each profile has its own packs, history, and favourites.</p></div></div>
+  <div id="profileList" class="profile-list"></div>
+  <form id="profileForm" class="profile-form">
+    <input id="profileName" maxlength="24" placeholder="New profile name" required>
+    <button class="primary">Add profile</button>
+  </form>
+</section>
+</main>
+</div>
+
+<dialog id="tonightDialog">
+<form method="dialog" class="dialog-card">
+  <h2>Tonight's Deck</h2>
+  <p>Build a shorter balanced deck from your enabled packs.</p>
+  <label>Length
+    <select id="tonightLength">
+      <option value="8">Quick — 8 cards</option>
+      <option value="15" selected>Medium — 15 cards</option>
+      <option value="25">Long — 25 cards</option>
+    </select>
+  </label>
+  <label class="switch-row"><input id="includeChallenges" type="checkbox" checked> Include challenge cards</label>
+  <div class="dialog-actions"><button value="cancel">Cancel</button><button id="buildTonightBtn" value="default" class="primary">Build deck</button></div>
+</form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>

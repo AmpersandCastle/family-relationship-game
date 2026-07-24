@@ -1,0 +1,2547 @@
+[
+  {
+    "id": "Laugh-0",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "What's the weirdest thing you believed as a kid?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-1",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "Which TV family would we fit into best?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-2",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "If we opened a ridiculous business together, what would it be?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-3",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "What's one food you'll never understand?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-4",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "If you had to swap lives with a celebrity for a week, who would it be?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-5",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "Which household chore deserves to become an Olympic event?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-6",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "What's your most useless talent?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-7",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "If our pet could talk, what would they say about us?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-8",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "Which fictional world would be the worst place to vacation?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-9",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "What's your funniest autocorrect or text-message mistake?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-10",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "If you had to eat one meal forever, what would it be?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-11",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "Which song do you secretly know every word to?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-12",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "What's something you pretend to like but really don't?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-13",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "If we competed on a reality show, which one would we win?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-14",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "What's the funniest thing you've seen me do?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-15",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "Which superpower sounds amazing but would actually be annoying?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-16",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "If you had to rename yourself tomorrow, what name would you choose?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-17",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "What's your most irrational pet peeve?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-18",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "Which animal best represents your personality today?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Laugh-19",
+    "category": "Laugh",
+    "icon": "😄",
+    "question": "What would future archaeologists completely misunderstand about us?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-0",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "Tell me about one of your happiest birthdays.",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-1",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "What's your earliest memory?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-2",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "What teacher had the biggest impact on you?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-3",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "What's one family tradition you loved?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-4",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "Tell me about a time you felt incredibly brave.",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-5",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "What was your first job like?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-6",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "What's a childhood game you miss?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-7",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "Tell me about your favourite vacation.",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-8",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "What's a moment you wish had lasted longer?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-9",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "What's a mistake that taught you something valuable?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-10",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "What's the best surprise you've ever received?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-11",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "Tell me about a friend you'll never forget.",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-12",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "What's something you were really proud of as a kid?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-13",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "What's a memory that always makes you laugh?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-14",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "When did you feel truly independent for the first time?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-15",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "What's a concert or event you'll always remember?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-16",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "What's one place from your childhood you'd love to revisit?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-17",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "Tell me about a time everything unexpectedly worked out.",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-18",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "What's a smell that instantly brings back memories?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Stories-19",
+    "category": "Stories",
+    "icon": "📖",
+    "question": "What's one story you've never told me?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-0",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "Where should we travel next?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-1",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "What's one skill you'd love to master?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-2",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "If money weren't an issue, what hobby would you start?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-3",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "What's one thing you'd love us to build together?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-4",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "What's near the top of your bucket list?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-5",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "What would your perfect Saturday look like?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-6",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "What's one thing you hope we're doing in ten years?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-7",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "If you could live anywhere for one year, where would you choose?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-8",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "What's something you'd love to create?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-9",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "Which language would you most like to learn?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-10",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "What's a small dream you've never mentioned?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-11",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "What adventure sounds exciting but slightly scary?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-12",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "If you wrote a book, what would it be about?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-13",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "What's something you'd love to teach our kids someday?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-14",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "What's one tradition we should start?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-15",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "What's one project we should tackle together?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-16",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "What would your dream backyard include?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-17",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "What's one thing you want to accomplish before you retire?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-18",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "What's a hobby we should try together?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Dreams-19",
+    "category": "Dreams",
+    "icon": "💭",
+    "question": "What's one thing you'd regret never attempting?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-0",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "What's something I do that makes you smile?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-1",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "When do you feel most appreciated?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-2",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "What's your favourite memory of us?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-3",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "What's something we're really good at as a team?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-4",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "What's one thing we should do more often?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-5",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "What's your favourite date we've ever had?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-6",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "What's something you admire about me?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-7",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "What's one thing we've overcome together?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-8",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "When do you feel closest to me?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-9",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "What's something small that always makes your day better?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-10",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "What's your favourite trip we've taken?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-11",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "What's something new you'd like us to try?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-12",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "Which inside joke still makes you laugh?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-13",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "What's one thing we've taught each other?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-14",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "What's something you hope never changes about us?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-15",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "What's a compliment you don't think I hear enough?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-16",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "What's one habit we could improve together?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-17",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "What's your favourite ordinary day we've shared?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-18",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "What makes our relationship unique?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Us-19",
+    "category": "Us",
+    "icon": "❤️",
+    "question": "What's something you're looking forward to doing with me this year?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-0",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "What does success mean to you now?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-1",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "What's something you've changed your mind about?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-2",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "What fear have you mostly overcome?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-3",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "What makes you feel truly at peace?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-4",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "What's something you're still trying to figure out?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-5",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "Who has shaped your life the most?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-6",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "What do you value more today than ten years ago?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-7",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "What's something you're grateful for that you rarely mention?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-8",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "What challenge made you stronger?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-9",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "What's something you'd like to be remembered for?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-10",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "What's one belief you hope you never lose?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-11",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "What's something you wish people understood about you?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-12",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "When do you feel most like yourself?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-13",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "What's one decision you're especially thankful you made?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-14",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "What motivates you when life gets difficult?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-15",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "What does home mean to you?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-16",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "What's something you hope we'll still be doing when we're old?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-17",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "If you could relive one day, which would it be?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-18",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "What's one question you've always wanted to ask me?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Deep-19",
+    "category": "Deep",
+    "icon": "🌙",
+    "question": "After tonight, what's one thing you learned about me?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Travel-0",
+    "category": "Travel",
+    "icon": "✈️",
+    "question": "What destination surprised you more than expected?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Travel-1",
+    "category": "Travel",
+    "icon": "✈️",
+    "question": "Would you rather plan every detail or decide as you go?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Travel-2",
+    "category": "Travel",
+    "icon": "✈️",
+    "question": "What is your ideal length for a vacation?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Travel-3",
+    "category": "Travel",
+    "icon": "✈️",
+    "question": "Which trip would you happily repeat exactly as it happened?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Travel-4",
+    "category": "Travel",
+    "icon": "✈️",
+    "question": "What destination is worth visiting mainly for the food?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Travel-5",
+    "category": "Travel",
+    "icon": "✈️",
+    "question": "Would you rather explore a huge city or a quiet small town?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Travel-6",
+    "category": "Travel",
+    "icon": "✈️",
+    "question": "What is one travel inconvenience you secretly enjoy?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Travel-7",
+    "category": "Travel",
+    "icon": "✈️",
+    "question": "Which country would you like to spend an entire month exploring?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Travel-8",
+    "category": "Travel",
+    "icon": "✈️",
+    "question": "What is your favourite memory from travelling together?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Travel-9",
+    "category": "Travel",
+    "icon": "✈️",
+    "question": "What unusual accommodation would you like to try?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Movies-0",
+    "category": "Movies",
+    "icon": "🎬",
+    "question": "What movie from your childhood still holds up?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Movies-1",
+    "category": "Movies",
+    "icon": "🎬",
+    "question": "Which film could you happily watch once every year?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Movies-2",
+    "category": "Movies",
+    "icon": "🎬",
+    "question": "What movie did everyone love that left you confused?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Movies-3",
+    "category": "Movies",
+    "icon": "🎬",
+    "question": "Which actor almost always makes a movie better?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Movies-4",
+    "category": "Movies",
+    "icon": "🎬",
+    "question": "What fictional home would you most like to live in?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Movies-5",
+    "category": "Movies",
+    "icon": "🎬",
+    "question": "Which movie deserves a sequel that never happened?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Movies-6",
+    "category": "Movies",
+    "icon": "🎬",
+    "question": "What movie soundtrack instantly puts you in its world?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Movies-7",
+    "category": "Movies",
+    "icon": "🎬",
+    "question": "Which film frightened you more than it probably should have?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Movies-8",
+    "category": "Movies",
+    "icon": "🎬",
+    "question": "What movie character would be fun for dinner but terrible as a roommate?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Movies-9",
+    "category": "Movies",
+    "icon": "🎬",
+    "question": "What forgotten movie would you like to show the kids someday?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Music-0",
+    "category": "Music",
+    "icon": "🎵",
+    "question": "What song instantly takes you back to high school?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Music-1",
+    "category": "Music",
+    "icon": "🎵",
+    "question": "Which album do you most strongly associate with your twenties?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Music-2",
+    "category": "Music",
+    "icon": "🎵",
+    "question": "What band did you discover before most people around you?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Music-3",
+    "category": "Music",
+    "icon": "🎵",
+    "question": "What artist have you grown to appreciate more with age?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Music-4",
+    "category": "Music",
+    "icon": "🎵",
+    "question": "Which concert do you most wish you could relive?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Music-5",
+    "category": "Music",
+    "icon": "🎵",
+    "question": "What song would belong in the opening credits of our life?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Music-6",
+    "category": "Music",
+    "icon": "🎵",
+    "question": "Which popular artist have you never really understood?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Music-7",
+    "category": "Music",
+    "icon": "🎵",
+    "question": "What music did your parents play that you now appreciate?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Music-8",
+    "category": "Music",
+    "icon": "🎵",
+    "question": "What song always makes a long drive better?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Music-9",
+    "category": "Music",
+    "icon": "🎵",
+    "question": "Which three artists would headline your perfect weekend festival?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Books-0",
+    "category": "Books",
+    "icon": "📚",
+    "question": "What book from childhood do you remember most clearly?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Books-1",
+    "category": "Books",
+    "icon": "📚",
+    "question": "Which book would you most like to read again for the first time?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Books-2",
+    "category": "Books",
+    "icon": "📚",
+    "question": "What fictional character would make a great friend?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Books-3",
+    "category": "Books",
+    "icon": "📚",
+    "question": "Which book deserved a better movie or television adaptation?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Books-4",
+    "category": "Books",
+    "icon": "📚",
+    "question": "What book changed how you thought about something?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Books-5",
+    "category": "Books",
+    "icon": "📚",
+    "question": "Which fictional library would you most like to visit?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Books-6",
+    "category": "Books",
+    "icon": "📚",
+    "question": "What author would you invite to dinner?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Books-7",
+    "category": "Books",
+    "icon": "📚",
+    "question": "Do you prefer discovering a new series or reading a perfect standalone book?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Books-8",
+    "category": "Books",
+    "icon": "📚",
+    "question": "What book would you recommend to almost anyone?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Books-9",
+    "category": "Books",
+    "icon": "📚",
+    "question": "Which unfinished book do you still intend to return to?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Video Games-0",
+    "category": "Video Games",
+    "icon": "🎮",
+    "question": "What video game first made you love gaming?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Video Games-1",
+    "category": "Video Games",
+    "icon": "🎮",
+    "question": "Which game would you most like to experience again for the first time?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Video Games-2",
+    "category": "Video Games",
+    "icon": "🎮",
+    "question": "What game has the best soundtrack?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Video Games-3",
+    "category": "Video Games",
+    "icon": "🎮",
+    "question": "Which game world would be a wonderful place to visit safely?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Video Games-4",
+    "category": "Video Games",
+    "icon": "🎮",
+    "question": "What older game most deserves a careful remake?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Video Games-5",
+    "category": "Video Games",
+    "icon": "🎮",
+    "question": "Which game character would be most useful during an emergency?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Video Games-6",
+    "category": "Video Games",
+    "icon": "🎮",
+    "question": "What game have you spent the most hours playing?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Video Games-7",
+    "category": "Video Games",
+    "icon": "🎮",
+    "question": "Which boss or level gave you the most trouble?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Video Games-8",
+    "category": "Video Games",
+    "icon": "🎮",
+    "question": "What game would you choose for a family tournament?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Video Games-9",
+    "category": "Video Games",
+    "icon": "🎮",
+    "question": "Which game mechanic never stops being satisfying?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Night-0",
+    "category": "Family Night",
+    "icon": "👨‍👩‍👧‍👦",
+    "question": "What is one of our funniest family memories?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Night-1",
+    "category": "Family Night",
+    "icon": "👨‍👩‍👧‍👦",
+    "question": "What family tradition should we keep forever?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Night-2",
+    "category": "Family Night",
+    "icon": "👨‍👩‍👧‍👦",
+    "question": "What is something each person in our family is especially good at?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Night-3",
+    "category": "Family Night",
+    "icon": "👨‍👩‍👧‍👦",
+    "question": "What would our family mascot be?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Night-4",
+    "category": "Family Night",
+    "icon": "👨‍👩‍👧‍👦",
+    "question": "If our family opened a restaurant, what would we serve?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Night-5",
+    "category": "Family Night",
+    "icon": "👨‍👩‍👧‍👦",
+    "question": "What is one adventure we should plan together?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Night-6",
+    "category": "Family Night",
+    "icon": "👨‍👩‍👧‍👦",
+    "question": "What is something kind a family member did recently?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Night-7",
+    "category": "Family Night",
+    "icon": "👨‍👩‍👧‍👦",
+    "question": "What would the title of a movie about our family be?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Night-8",
+    "category": "Family Night",
+    "icon": "👨‍👩‍👧‍👦",
+    "question": "What ordinary family moment do you think you'll remember years from now?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Night-9",
+    "category": "Family Night",
+    "icon": "👨‍👩‍👧‍👦",
+    "question": "What new family tradition should we invent?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-0",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "If you could invent a new animal, what would it be like?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-1",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "What would you build if you had unlimited LEGO?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-2",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "If your bedroom had a secret door, where would it lead?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-3",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "Which fictional character would make the best teacher?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-4",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "What is the funniest rule you could add to school?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-5",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "If you could become amazing at one skill instantly, what would it be?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-6",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "What three things would you bring to a friendly alien?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-7",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "What would your dream treehouse include?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-8",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "If you created a holiday, how would people celebrate it?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-9",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "What is something grown-ups should remember about being a kid?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-10",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "If toys came alive at night, what would yours do?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-11",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "What would you name a pet dragon?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-12",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "If you designed a new playground, what would it include?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-13",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "What is the best sound in the world?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-14",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "Which animal would be the funniest to ride to school?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-15",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "If you could add one room to our house, what would it be?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-16",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "What would your superhero name and power be?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-17",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "If you ran a restaurant for monsters, what would be on the menu?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-18",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "What is the strangest invention that might actually be useful?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-19",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "If you could shrink to the size of an ant for one hour, what would you explore?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-20",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "What is one thing you would like to learn from someone in our family?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-21",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "If you could make one chore fun, which chore would you choose and how?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-22",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "What three items would you pack for a trip to the moon?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-23",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "What fictional creature would make the best pet?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-24",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "If you could create a new school subject, what would students do?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-25",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "What is your favourite family memory from this year?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-26",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "If you could plan tomorrow for the whole family, what would we do?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-27",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "What is something kind someone did for you recently?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-28",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "What is one thing you are proud of learning?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Kids Edition-29",
+    "category": "Kids Edition",
+    "icon": "🧒",
+    "question": "What question would you ask your future self?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Around the World-0",
+    "category": "Around the World",
+    "icon": "🌎",
+    "question": "Which country's everyday lifestyle would you most like to experience?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Around the World-1",
+    "category": "Around the World",
+    "icon": "🌎",
+    "question": "What international celebration would you like to attend?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Around the World-2",
+    "category": "Around the World",
+    "icon": "🌎",
+    "question": "Which world landmark would be most exciting to see in person?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Around the World-3",
+    "category": "Around the World",
+    "icon": "🌎",
+    "question": "What foreign language sounds especially beautiful to you?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Around the World-4",
+    "category": "Around the World",
+    "icon": "🌎",
+    "question": "Which country's food would you like to explore more deeply?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Around the World-5",
+    "category": "Around the World",
+    "icon": "🌎",
+    "question": "Would you rather cross a continent by train or sail between islands?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Around the World-6",
+    "category": "Around the World",
+    "icon": "🌎",
+    "question": "What tradition from another culture do you find especially meaningful?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Around the World-7",
+    "category": "Around the World",
+    "icon": "🌎",
+    "question": "Which ancient civilization would you most like to visit for one day?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Around the World-8",
+    "category": "Around the World",
+    "icon": "🌎",
+    "question": "What place in the world looks almost unreal in photographs?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Around the World-9",
+    "category": "Around the World",
+    "icon": "🌎",
+    "question": "Which region would you like to learn much more about?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Geek Edition-0",
+    "category": "Geek Edition",
+    "icon": "👾",
+    "question": "Which video-game world would you most like to explore safely?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Geek Edition-1",
+    "category": "Geek Edition",
+    "icon": "👾",
+    "question": "What game deserves a modern remake?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Geek Edition-2",
+    "category": "Geek Edition",
+    "icon": "👾",
+    "question": "Which fictional technology do you wish actually existed?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Geek Edition-3",
+    "category": "Geek Edition",
+    "icon": "👾",
+    "question": "What character class would best match your real personality?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Geek Edition-4",
+    "category": "Geek Edition",
+    "icon": "👾",
+    "question": "Which old game still has nearly perfect design?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Geek Edition-5",
+    "category": "Geek Edition",
+    "icon": "👾",
+    "question": "What fictional universe has the best music?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Geek Edition-6",
+    "category": "Geek Edition",
+    "icon": "👾",
+    "question": "Which robot or artificial intelligence would you trust most?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Geek Edition-7",
+    "category": "Geek Edition",
+    "icon": "👾",
+    "question": "What game would you choose to introduce someone to gaming?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Geek Edition-8",
+    "category": "Geek Edition",
+    "icon": "👾",
+    "question": "Which fantasy item would be most useful in ordinary life?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Geek Edition-9",
+    "category": "Geek Edition",
+    "icon": "👾",
+    "question": "What geeky hobby would you enjoy having unlimited time for?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Foods-0",
+    "category": "Foods",
+    "icon": "🍜",
+    "question": "What meal could you happily eat every week?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Foods-1",
+    "category": "Foods",
+    "icon": "🍜",
+    "question": "What food did you dislike as a child but enjoy now?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Foods-2",
+    "category": "Foods",
+    "icon": "🍜",
+    "question": "What is the best meal we've ever made together?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Foods-3",
+    "category": "Foods",
+    "icon": "🍜",
+    "question": "Which country would you visit primarily for its food?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Foods-4",
+    "category": "Foods",
+    "icon": "🍜",
+    "question": "What snack combination sounds strange but works perfectly?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Foods-5",
+    "category": "Foods",
+    "icon": "🍜",
+    "question": "What dish would you like to learn to make really well?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Foods-6",
+    "category": "Foods",
+    "icon": "🍜",
+    "question": "What restaurant meal would you most like to recreate at home?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Foods-7",
+    "category": "Foods",
+    "icon": "🍜",
+    "question": "Which dessert is rarely worth the calories?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Foods-8",
+    "category": "Foods",
+    "icon": "🍜",
+    "question": "What ingredient instantly improves almost any meal?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Foods-9",
+    "category": "Foods",
+    "icon": "🍜",
+    "question": "If you designed a tasting menu, what five foods would appear?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Animals & Nature-0",
+    "category": "Animals & Nature",
+    "icon": "🦊",
+    "question": "If you could talk to one kind of animal, which would you choose?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Animals & Nature-1",
+    "category": "Animals & Nature",
+    "icon": "🦊",
+    "question": "What animal has the coolest survival skill?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Animals & Nature-2",
+    "category": "Animals & Nature",
+    "icon": "🦊",
+    "question": "If you discovered a new species, what would you name it?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Animals & Nature-3",
+    "category": "Animals & Nature",
+    "icon": "🦊",
+    "question": "Would you rather explore a rainforest, coral reef, or Arctic tundra?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Animals & Nature-4",
+    "category": "Animals & Nature",
+    "icon": "🦊",
+    "question": "What animal would make the funniest school principal?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Animals & Nature-5",
+    "category": "Animals & Nature",
+    "icon": "🦊",
+    "question": "If you could safely spend a day with any wild animal, which one?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Animals & Nature-6",
+    "category": "Animals & Nature",
+    "icon": "🦊",
+    "question": "What natural place would you most like to explore?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Animals & Nature-7",
+    "category": "Animals & Nature",
+    "icon": "🦊",
+    "question": "Which animal would win a talent show, and what would it do?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Animals & Nature-8",
+    "category": "Animals & Nature",
+    "icon": "🦊",
+    "question": "What tiny creature deserves more respect?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Animals & Nature-9",
+    "category": "Animals & Nature",
+    "icon": "🦊",
+    "question": "If you could protect one habitat forever, which would you choose?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Superpowers & Heroes-0",
+    "category": "Superpowers & Heroes",
+    "icon": "🦸",
+    "question": "What superpower would be most useful on a normal school day?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Superpowers & Heroes-1",
+    "category": "Superpowers & Heroes",
+    "icon": "🦸",
+    "question": "What would your superhero costume look like?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Superpowers & Heroes-2",
+    "category": "Superpowers & Heroes",
+    "icon": "🦸",
+    "question": "Would you rather fly, teleport, or become invisible?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Superpowers & Heroes-3",
+    "category": "Superpowers & Heroes",
+    "icon": "🦸",
+    "question": "What would your hero headquarters contain?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Superpowers & Heroes-4",
+    "category": "Superpowers & Heroes",
+    "icon": "🦸",
+    "question": "Who would be your sidekick?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Superpowers & Heroes-5",
+    "category": "Superpowers & Heroes",
+    "icon": "🦸",
+    "question": "What silly weakness would your superhero have?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Superpowers & Heroes-6",
+    "category": "Superpowers & Heroes",
+    "icon": "🦸",
+    "question": "What problem in the world would your hero solve first?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Superpowers & Heroes-7",
+    "category": "Superpowers & Heroes",
+    "icon": "🦸",
+    "question": "Invent a villain who is more funny than frightening.",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Superpowers & Heroes-8",
+    "category": "Superpowers & Heroes",
+    "icon": "🦸",
+    "question": "Which everyday person deserves to be called a hero?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Superpowers & Heroes-9",
+    "category": "Superpowers & Heroes",
+    "icon": "🦸",
+    "question": "What rule should every superhero have to follow?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "School—but Fun-0",
+    "category": "School—but Fun",
+    "icon": "🏫",
+    "question": "If you were principal for one day, what would you change?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "School—but Fun-1",
+    "category": "School—but Fun",
+    "icon": "🏫",
+    "question": "What new subject should every school teach?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "School—but Fun-2",
+    "category": "School—but Fun",
+    "icon": "🏫",
+    "question": "How would you redesign recess?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "School—but Fun-3",
+    "category": "School—but Fun",
+    "icon": "🏫",
+    "question": "What would make homework much more interesting?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "School—but Fun-4",
+    "category": "School—but Fun",
+    "icon": "🏫",
+    "question": "If desks could be replaced with anything, what would you choose?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "School—but Fun-5",
+    "category": "School—but Fun",
+    "icon": "🏫",
+    "question": "What school lunch should appear once every month?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "School—but Fun-6",
+    "category": "School—but Fun",
+    "icon": "🏫",
+    "question": "Which fictional character should teach a class?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "School—but Fun-7",
+    "category": "School—but Fun",
+    "icon": "🏫",
+    "question": "What would your dream classroom include?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "School—but Fun-8",
+    "category": "School—but Fun",
+    "icon": "🏫",
+    "question": "What harmless silly rule would make school more fun?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "School—but Fun-9",
+    "category": "School—but Fun",
+    "icon": "🏫",
+    "question": "What field trip should every student get to take?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Gross, Weird & Wonderful-0",
+    "category": "Gross, Weird & Wonderful",
+    "icon": "🤢",
+    "question": "What is the grossest food combination you can imagine?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Gross, Weird & Wonderful-1",
+    "category": "Gross, Weird & Wonderful",
+    "icon": "🤢",
+    "question": "Would you rather sneeze bubbles or hiccup confetti?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Gross, Weird & Wonderful-2",
+    "category": "Gross, Weird & Wonderful",
+    "icon": "🤢",
+    "question": "What weird animal fact do you know?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Gross, Weird & Wonderful-3",
+    "category": "Gross, Weird & Wonderful",
+    "icon": "🤢",
+    "question": "Invent a disgusting flavour of toothpaste.",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Gross, Weird & Wonderful-4",
+    "category": "Gross, Weird & Wonderful",
+    "icon": "🤢",
+    "question": "What would happen if socks grew like plants?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Gross, Weird & Wonderful-5",
+    "category": "Gross, Weird & Wonderful",
+    "icon": "🤢",
+    "question": "Which is worse: stepping in slime or sitting on a wet sponge?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Gross, Weird & Wonderful-6",
+    "category": "Gross, Weird & Wonderful",
+    "icon": "🤢",
+    "question": "Invent a monster made from three gross things.",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Gross, Weird & Wonderful-7",
+    "category": "Gross, Weird & Wonderful",
+    "icon": "🤢",
+    "question": "What strange smell would make a terrible perfume?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Gross, Weird & Wonderful-8",
+    "category": "Gross, Weird & Wonderful",
+    "icon": "🤢",
+    "question": "Would you eat a bug-flavoured candy if it tasted good?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Gross, Weird & Wonderful-9",
+    "category": "Gross, Weird & Wonderful",
+    "icon": "🤢",
+    "question": "What is something gross that is also scientifically fascinating?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Sports & Games-0",
+    "category": "Sports & Games",
+    "icon": "⚽",
+    "question": "If you invented a new sport, how would it work?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Sports & Games-1",
+    "category": "Sports & Games",
+    "icon": "⚽",
+    "question": "What sport would be funniest in zero gravity?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Sports & Games-2",
+    "category": "Sports & Games",
+    "icon": "⚽",
+    "question": "Which family member would be best on your dream team?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Sports & Games-3",
+    "category": "Sports & Games",
+    "icon": "⚽",
+    "question": "Would you rather win with skill or with a lucky final play?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Sports & Games-4",
+    "category": "Sports & Games",
+    "icon": "⚽",
+    "question": "What playground game deserves a championship league?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Sports & Games-5",
+    "category": "Sports & Games",
+    "icon": "⚽",
+    "question": "If animals competed in the Olympics, who would win what event?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Sports & Games-6",
+    "category": "Sports & Games",
+    "icon": "⚽",
+    "question": "What video game should become a real-life sport?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Sports & Games-7",
+    "category": "Sports & Games",
+    "icon": "⚽",
+    "question": "What new rule would make soccer or hockey sillier?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Sports & Games-8",
+    "category": "Sports & Games",
+    "icon": "⚽",
+    "question": "Which sport would you most like to become great at?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Sports & Games-9",
+    "category": "Sports & Games",
+    "icon": "⚽",
+    "question": "What makes someone a great teammate?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Memories-0",
+    "category": "Family Memories",
+    "icon": "📸",
+    "question": "What family trip do you remember most clearly?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Memories-1",
+    "category": "Family Memories",
+    "icon": "📸",
+    "question": "What is one family moment that always makes you laugh?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Memories-2",
+    "category": "Family Memories",
+    "icon": "📸",
+    "question": "Which family celebration has been your favourite?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Memories-3",
+    "category": "Family Memories",
+    "icon": "📸",
+    "question": "What ordinary day together turned out to be special?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Memories-4",
+    "category": "Family Memories",
+    "icon": "📸",
+    "question": "What is a meal you remember sharing with the family?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Memories-5",
+    "category": "Family Memories",
+    "icon": "📸",
+    "question": "What family tradition should never disappear?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Memories-6",
+    "category": "Family Memories",
+    "icon": "📸",
+    "question": "What is something kind a family member did for you?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Memories-7",
+    "category": "Family Memories",
+    "icon": "📸",
+    "question": "Which old family photo tells the best story?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Memories-8",
+    "category": "Family Memories",
+    "icon": "📸",
+    "question": "What is something our family handled well together?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Family Memories-9",
+    "category": "Family Memories",
+    "icon": "📸",
+    "question": "What new memory should we try to create this year?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Future Me-0",
+    "category": "Future Me",
+    "icon": "🚀",
+    "question": "What job would be fun to try when you're older?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Future Me-1",
+    "category": "Future Me",
+    "icon": "🚀",
+    "question": "What skill do you hope future-you has mastered?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Future Me-2",
+    "category": "Future Me",
+    "icon": "🚀",
+    "question": "Where might you like to live someday?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Future Me-3",
+    "category": "Future Me",
+    "icon": "🚀",
+    "question": "What would your future home definitely include?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Future Me-4",
+    "category": "Future Me",
+    "icon": "🚀",
+    "question": "What advice would you send to yourself ten years from now?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Future Me-5",
+    "category": "Future Me",
+    "icon": "🚀",
+    "question": "What kind of person do you hope to become?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Future Me-6",
+    "category": "Future Me",
+    "icon": "🚀",
+    "question": "What invention do you hope exists when you're grown up?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Future Me-7",
+    "category": "Future Me",
+    "icon": "🚀",
+    "question": "What adventure should future-you remember to take?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Future Me-8",
+    "category": "Future Me",
+    "icon": "🚀",
+    "question": "What is one thing you hope never changes about you?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Future Me-9",
+    "category": "Future Me",
+    "icon": "🚀",
+    "question": "What question would you ask yourself at age twenty?",
+    "instruction": "Take your time. There are no wrong answers.",
+    "type": "question"
+  },
+  {
+    "id": "Special-0",
+    "category": "Special",
+    "label": "Both Answer",
+    "icon": "💬",
+    "question": "Everyone answers the next question.",
+    "instruction": "Draw another card and take turns.",
+    "type": "special"
+  },
+  {
+    "id": "Special-1",
+    "category": "Special",
+    "label": "Reverse",
+    "icon": "🔄",
+    "question": "Answer the last question for someone else.",
+    "instruction": "Then let them reveal how close you were.",
+    "type": "special"
+  },
+  {
+    "id": "Special-2",
+    "category": "Special",
+    "label": "Photo Challenge",
+    "icon": "📷",
+    "question": "Find a photo connected to your last answer.",
+    "instruction": "Show it and tell the story.",
+    "type": "special"
+  },
+  {
+    "id": "Special-3",
+    "category": "Special",
+    "label": "Soundtrack",
+    "icon": "🎧",
+    "question": "Choose a song that matches your last answer.",
+    "instruction": "Play it or explain why it fits.",
+    "type": "special"
+  },
+  {
+    "id": "Special-4",
+    "category": "Special",
+    "label": "Wild Card",
+    "icon": "⭐",
+    "question": "Ask any question you have been wondering.",
+    "instruction": "Everyone gets one free pass.",
+    "type": "special"
+  },
+  {
+    "id": "Special-5",
+    "category": "Special",
+    "label": "Time Machine",
+    "icon": "⏰",
+    "question": "Choose a day you would revisit together.",
+    "instruction": "Where would you go?",
+    "type": "special"
+  },
+  {
+    "id": "Special-6",
+    "category": "Special",
+    "label": "Compliment",
+    "icon": "💛",
+    "question": "Give someone a specific compliment.",
+    "instruction": "Choose something you have not mentioned recently.",
+    "type": "special"
+  },
+  {
+    "id": "Special-7",
+    "category": "Special",
+    "label": "Tell Me More",
+    "icon": "➕",
+    "question": "Return to the last answer.",
+    "instruction": "Ask one thoughtful follow-up.",
+    "type": "special"
+  },
+  {
+    "id": "Special-8",
+    "category": "Special",
+    "label": "Make Me Guess",
+    "icon": "🕵️",
+    "question": "Think of an answer but do not say it.",
+    "instruction": "Give three clues.",
+    "type": "special"
+  },
+  {
+    "id": "Special-9",
+    "category": "Special",
+    "label": "Sixty-Second Story",
+    "icon": "⏱️",
+    "question": "Tell a complete story in sixty seconds.",
+    "instruction": "Funny, meaningful, or ordinary.",
+    "type": "special"
+  },
+  {
+    "id": "Special-10",
+    "category": "Special",
+    "label": "Finish the Sentence",
+    "icon": "✍️",
+    "question": "Finish: “Lately, I have been thinking about…”",
+    "instruction": "Anyone may answer.",
+    "type": "special"
+  },
+  {
+    "id": "Special-11",
+    "category": "Special",
+    "label": "Gratitude",
+    "icon": "🙏",
+    "question": "Name something from this week you are grateful for.",
+    "instruction": "Explain why it mattered.",
+    "type": "special"
+  },
+  {
+    "id": "Special-12",
+    "category": "Special",
+    "label": "Cheers",
+    "icon": "🥂",
+    "question": "Raise your drinks or snacks.",
+    "instruction": "Share an unprompted happy memory.",
+    "type": "special"
+  },
+  {
+    "id": "Special-13",
+    "category": "Special",
+    "label": "Free Pass",
+    "icon": "⏭️",
+    "question": "Keep this card.",
+    "instruction": "Use it later to skip any question.",
+    "type": "special"
+  },
+  {
+    "id": "Special-14",
+    "category": "Special",
+    "label": "Everyone Chooses",
+    "icon": "🎯",
+    "question": "Each person chooses the next category.",
+    "instruction": "Randomly pick one of those choices.",
+    "type": "special"
+  },
+  {
+    "id": "Challenge-0",
+    "category": "Challenge",
+    "label": "Pirate Mode",
+    "icon": "🏴‍☠️",
+    "question": "Everyone talks like a pirate until the next card.",
+    "instruction": "Complete the challenge, then draw again.",
+    "type": "challenge"
+  },
+  {
+    "id": "Challenge-1",
+    "category": "Challenge",
+    "label": "Quick Draw",
+    "icon": "✏️",
+    "question": "Draw your answer in 30 seconds. Everyone else guesses.",
+    "instruction": "Complete the challenge, then draw again.",
+    "type": "challenge"
+  },
+  {
+    "id": "Challenge-2",
+    "category": "Challenge",
+    "label": "Three Words",
+    "icon": "3️⃣",
+    "question": "Answer the next question using exactly three words.",
+    "instruction": "Complete the challenge, then draw again.",
+    "type": "challenge"
+  },
+  {
+    "id": "Challenge-3",
+    "category": "Challenge",
+    "label": "One-Sentence Story",
+    "icon": "🧵",
+    "question": "Tell a story together, one sentence per person.",
+    "instruction": "Complete the challenge, then draw again.",
+    "type": "challenge"
+  },
+  {
+    "id": "Challenge-4",
+    "category": "Challenge",
+    "label": "Hum It",
+    "icon": "🎵",
+    "question": "Hum a song until someone guesses it.",
+    "instruction": "Complete the challenge, then draw again.",
+    "type": "challenge"
+  },
+  {
+    "id": "Challenge-5",
+    "category": "Challenge",
+    "label": "Freeze Frame",
+    "icon": "📸",
+    "question": "Recreate a favourite family photo pose.",
+    "instruction": "Complete the challenge, then draw again.",
+    "type": "challenge"
+  },
+  {
+    "id": "Challenge-6",
+    "category": "Challenge",
+    "label": "Sound Effects",
+    "icon": "🔊",
+    "question": "Add dramatic sound effects to the next answer.",
+    "instruction": "Complete the challenge, then draw again.",
+    "type": "challenge"
+  },
+  {
+    "id": "Challenge-7",
+    "category": "Challenge",
+    "label": "Opposite Answer",
+    "icon": "↔️",
+    "question": "Give the silliest opposite answer before the real one.",
+    "instruction": "Complete the challenge, then draw again.",
+    "type": "challenge"
+  },
+  {
+    "id": "Challenge-8",
+    "category": "Challenge",
+    "label": "Act It Out",
+    "icon": "🎭",
+    "question": "Act out your answer without speaking.",
+    "instruction": "Complete the challenge, then draw again.",
+    "type": "challenge"
+  },
+  {
+    "id": "Challenge-9",
+    "category": "Challenge",
+    "label": "Lightning Round",
+    "icon": "⚡",
+    "question": "Everyone answers the next question in ten seconds.",
+    "instruction": "Complete the challenge, then draw again.",
+    "type": "challenge"
+  }
+]
